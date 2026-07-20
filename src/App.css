@@ -1,0 +1,66 @@
+/* src/index.css */
+@import "tailwindcss";
+
+.sidebar {
+    @apply flex flex-col gap-3 p-6 h-screen w-82 
+}
+.sidebar>*:not(span){
+    @apply p-1.5
+}
+.btn{
+    @apply p-3 rounded-lg flex gap-2.5 items-center text-(--color-text-primary)
+}
+.primary-btn{
+    @apply p-3 rounded-lg flex gap-2.5 items-center bg-(--color-primary) text-white
+}
+.btn:hover{
+    @apply bg-(--color-bg-23)
+}
+.sidebarBtnActive {
+    @apply bg-(--color-bg-23)
+}
+.primary-btn:hover{
+    background: #6c9bff;
+}
+.footer {
+    @apply flex flex-col gap-3 p-8 px-16 pt-0 justify-between
+}
+.links>*:hover{
+    @apply text-(--color-accent) scale-110
+}
+.calc-btns {
+    @apply p-4 rounded-full bg-(--color-bg-24) text-(--color-text) text-lg
+}
+.calc-btns:hover {
+    @apply bg-(--color-bg)
+}
+.content {
+    @apply text-(--color-text-primary) max-w-6xl font-semibold space-y-10 leading-10 text-[15px] text-justify
+}
+.question-title{
+    @apply text-(--color-text-muted) underline decoration-3 underline-offset-12 decoration-(--color-primary) text-2xl
+}
+.select{
+    @apply cursor-pointer block w-full px-4 py-2 text-(--color-text-primary) bg-(--color-bg-23) border border-(--) rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 appearance-none
+}
+.res-card {
+    @apply bg-(--color-bg-23) rounded-lg p-4 flex flex-col gap-2
+}
+.co-input{
+    @apply flex flex-col-reverse gap-2 max-w-lg *:text-(--color-text)
+}
+.co-input-select{
+    @apply flex gap-2 max-w-lg *:text-(--color-text)
+}
+.co-input>input,
+ .co-input-select .input-select{
+    @apply  border rounded-xl px-4 py-3 outline-none focus:border-(--color-primary)
+}
+.co-input>input::placeholder,
+ .co-input-select .input-select::placeholder{
+    @apply text-(--color-text-muted)
+}
+.co-input>label{
+    @apply text-sm peer-focus:text-(--color-primary) font-bold
+}
+

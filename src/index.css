@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+/* website colors */
+:root {
+  --color-primary: #2563EB;
+  --color-secondary: #16A34A;
+  --color-accent: #4F46E5;
+  --color-accent-2: #cac7ff;
+
+  --color-bg: #F8FAFC;
+  --color-bg-23: rgb(240, 242, 250);
+  --color-bg-2: #ececf3;
+  --color-bg-24: #cbd3ff;
+  --border-color: rgb(237, 237, 237);
+  --color-text: #0F172A;
+  --color-text-muted: #64748B;
+  --color-text-primary: #666f81;
+  --color-footer-bg: #F8FAFC;
+  
+  --color-error: #DC2626;
+
+  background-color: var(--color-bg);
+}
+.dark {
+  --color-primary: #3B82F6;
+  --color-secondary: #22C55E;
+  --color-accent: #6366F1;
+  --color-accent-2: #2A2A5A;
+  
+  --color-bg: #0F172A;
+  --color-bg-23: #111C33;
+  --color-bg-2: #1E293B;
+  --color-bg-24: #2a2f55;
+  
+  --border-color: #243244;
+
+  --color-text: #F1F5F9;
+  --color-text-muted: #94A3B8;
+  --color-text-primary: #d9d9d9;
+  --color-footer-bg: #0F172A;
+
+  --color-error: #F87171;
+
+  background-color: var(--color-bg);
+}
+* {
+    font-family: "Cairo", sans-serif;
+    font-optical-sizing: auto;
+    transition: all 0.2s ease-in-out;
+    -webkit-transition: all 0.2s ease-in-out;
+    -moz-transition: all 0.2s ease-in-out;
+    -ms-transition: all 0.2s ease-in-out;
+    -o-transition: all 0.2s ease-in-out;
+}
+::selection {
+  background: var(--color-accent); /* Highlight color */
+  color: var(--color-bg);      /* Text color while selected */
+}
+/* Required for Firefox */
+::-moz-selection {
+  background: yellow;
+  color: black;
+}
+/*apply method to apply some classes in all of elements(*) */
+@layer base {
+    * {
+        @apply font-bold
+    }
+    button{
+        @apply cursor-pointer
+    }
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
